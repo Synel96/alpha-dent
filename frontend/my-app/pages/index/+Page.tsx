@@ -84,10 +84,10 @@ function Page() {
         brandMark={
           <>
             Alphadent{" "}
-            <span aria-hidden className="hidden text-brand-gold-muted sm:inline">
+            <span aria-hidden className="hidden text-brand-gold sm:inline">
               ·
             </span>{" "}
-            <span className="block text-brand-gold-light/85 sm:inline">{t("home.hero.brandLine")}</span>
+            <span className="block text-brand-gold-light sm:inline">{t("home.hero.brandLine")}</span>
           </>
         }
         ctaHref={heroBooking.href}

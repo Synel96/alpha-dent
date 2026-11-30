@@ -250,7 +250,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
                     sheet trigger, so there's nothing here to lose in a photo. */}
                 <div
                   aria-hidden
-                  className="absolute -inset-x-4 -inset-y-2 rounded-full bg-black/35 backdrop-blur-sm transition-opacity duration-200"
+                  className="absolute -inset-x-4 -inset-y-2 rounded-full bg-black/55 backdrop-blur-sm transition-opacity duration-200"
                   style={{ opacity: 1 - heroProgress }}
                 />
                 <NavigationMenu viewport={false}>

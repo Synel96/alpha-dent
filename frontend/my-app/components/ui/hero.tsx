@@ -582,7 +582,9 @@ export function Hero({
             // Darken in from the left, where the copy sits, strongly enough that the
             // gold quote stays readable over any video frame. The right side keeps a
             // lighter tint so the clip still shows through behind the status card.
-            <div className="absolute inset-0 bg-gradient-to-r from-black/[0.78] via-black/55 via-45% to-black/25" />
+            // On phones the copy spans the whole width, over the brightest part
+            // of the frame too, so there it is an even, stronger tint (WCAG 1.4.3).
+            <div className="absolute inset-0 bg-black/70 md:bg-transparent md:bg-gradient-to-r md:from-black/[0.78] md:via-black/55 md:via-45% md:to-black/25" />
           ) : null}
           {/* Only the bottom third fades into the page background, so the video
               stays bright and the hero still flows into the next section. */}
@@ -624,13 +626,13 @@ export function Hero({
                 </blockquote>
               ) : null}
               {tagline ? (
-                <p className="-mt-1 inline-flex items-center gap-2 text-sm text-brand-gold-muted [text-shadow:0_1px_10px_rgba(0,0,0,0.7)]">
+                <p className="-mt-1 inline-flex items-center gap-2 text-sm text-brand-gold-light/90 [text-shadow:0_1px_10px_rgba(0,0,0,0.7)]">
                   {TaglineIcon ? <TaglineIcon aria-hidden className="size-4 shrink-0 text-brand-gold" /> : null}
                   {tagline}
                 </p>
               ) : null}
               {brandMark ? (
-                <h1 className="text-sm font-semibold uppercase leading-relaxed tracking-[0.32em] text-brand-gold [text-shadow:0_1px_10px_rgba(0,0,0,0.7)]">
+                <h1 className="text-sm font-semibold uppercase leading-relaxed tracking-[0.32em] text-brand-gold-light [text-shadow:0_1px_10px_rgba(0,0,0,0.7)]">
                   {brandMark}
                 </h1>
               ) : null}
