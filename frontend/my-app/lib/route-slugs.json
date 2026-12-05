@@ -41,6 +41,12 @@
     "de": "/leistungen/zahnerhaltung",
     "it": "/servizi/trattamenti-conservativi"
   },
+  "/szolgaltatasaink/ausztriai-ugyfeleknek": {
+    "hu": "/szolgaltatasaink/ausztriai-ugyfeleknek",
+    "en": "/services/for-patients-from-austria",
+    "de": "/leistungen/fuer-patienten-aus-oesterreich",
+    "it": "/servizi/per-pazienti-dall-austria"
+  },
   "/galeria": {
     "hu": "/galeria",
     "en": "/gallery",

@@ -51,6 +51,10 @@ const SERVICE_LINKS = [
   { labelKey: "services.szajsebeszet.nav", path: "/szolgaltatasaink/szajsebeszet" },
   { labelKey: "services.esztetikaiFogaszat.nav", path: "/szolgaltatasaink/esztetikai-fogaszat" },
   { labelKey: "services.fogmegtartoKezelesek.nav", path: "/szolgaltatasaink/fogmegtarto-kezelesek" },
+  // Not in the main navbar: this page has no real audience outside Austria,
+  // so it only needs to be reachable (footer link + indexed/crawlable), not
+  // shown to every visitor.
+  { labelKey: "services.ausztriaiUgyfeleknek.nav", path: "/szolgaltatasaink/ausztriai-ugyfeleknek" },
 ];
 
 const HEADING = "mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold-light";

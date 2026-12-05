@@ -59,6 +59,11 @@
       "permanent": true
     },
     {
+      "source": "/szolgaltatasaink/ausztriai-ugyfeleknek",
+      "destination": "/hu/szolgaltatasaink/ausztriai-ugyfeleknek",
+      "permanent": true
+    },
+    {
       "source": "/galeria",
       "destination": "/hu/galeria",
       "permanent": true

@@ -11,6 +11,7 @@ export type MetaPage =
   | "szajsebeszet"
   | "esztetikaiFogaszat"
   | "fogmegtartoKezelesek"
+  | "ausztriaiUgyfeleknek"
   | "gallery"
   | "faq"
   | "contact"
@@ -56,6 +57,11 @@ export const metaResources = {
           title: "Tömés és gyökérkezelés Sopronban | Alphadent",
           description:
             "Fogmegtartó kezelések Sopronban: esztétikus tömés, inlay, onlay és korszerű gépi gyökérkezelés, hogy saját foga minél tovább megmaradjon.",
+        },
+        ausztriaiUgyfeleknek: {
+          title: "Fogászat ausztriai pácienseknek Sopronban | Alphadent",
+          description:
+            "Fogászati kezelés osztrák és burgenlandi pácienseknek Sopronban: németül beszélő csapat, ingyenes parkolás, előzetes árajánlat. Bécstől egy órára.",
         },
         gallery: {
           title: "Galéria – fogtechnikai labor Sopronban | Alphadent",
@@ -118,6 +124,11 @@ export const metaResources = {
           description:
             "Tooth-preserving treatment in Sopron: tooth-coloured fillings, inlays, onlays and modern machine root canal treatment to keep your own teeth longer.",
         },
+        ausztriaiUgyfeleknek: {
+          title: "Dental Care in Sopron for Patients from Austria | Alphadent",
+          description:
+            "Dental treatment in Sopron for patients from Austria: German-speaking team, free parking, upfront cost estimate. About an hour from Vienna.",
+        },
         gallery: {
           title: "Gallery – Dental Laboratory in Sopron | Alphadent",
           description:
@@ -179,6 +190,11 @@ export const metaResources = {
           description:
             "Zahnerhaltung in Sopron: zahnfarbene Füllungen, Inlays, Onlays und moderne maschinelle Wurzelbehandlung, damit Ihre eigenen Zähne länger bleiben.",
         },
+        ausztriaiUgyfeleknek: {
+          title: "Zahnbehandlung in Sopron für Österreicher | Alphadent",
+          description:
+            "Zahnbehandlung in Sopron für Patienten aus Wien und dem Burgenland: deutschsprachiges Team, kostenloses Parken, Kostenvoranschlag vor der Anreise.",
+        },
         gallery: {
           title: "Galerie – Dentallabor in Sopron | Alphadent",
           description:
@@ -239,6 +255,11 @@ export const metaResources = {
           title: "Otturazioni e devitalizzazione a Sopron | Alphadent",
           description:
             "Conservativa a Sopron: otturazioni estetiche, intarsi e moderna devitalizzazione meccanica, per conservare più a lungo i propri denti.",
+        },
+        ausztriaiUgyfeleknek: {
+          title: "Cure dentistiche a Sopron per austriaci | Alphadent",
+          description:
+            "Cure dentistiche a Sopron per pazienti austriaci: team di lingua tedesca, parcheggio gratuito, preventivo prima del viaggio. A un'ora da Vienna.",
         },
         gallery: {
           title: "Galleria – laboratorio odontotecnico a Sopron | Alphadent",

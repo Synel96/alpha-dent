@@ -107,6 +107,11 @@ function pageLabel(locale: Locale, pathname: string): string | undefined {
   for (const slug of SERVICE_SLUGS) {
     labels[SERVICE_PATHS[slug]] = servicesResources[locale].services[slug].nav;
   }
+  // Not a SERVICE_SLUGS entry on purpose: kept out of the services hub and
+  // home carousel, but still needs a breadcrumb label since it's a real,
+  // indexable page under /szolgaltatasaink/.
+  labels["/szolgaltatasaink/ausztriai-ugyfeleknek"] =
+    servicesResources[locale].services.ausztriaiUgyfeleknek.nav;
   return labels[pathname];
 }
 

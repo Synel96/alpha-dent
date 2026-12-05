@@ -161,6 +161,37 @@ export const servicesResources = {
           "Gyökérkezelésnél a gyökércsatorna pontos hosszát VDW Raypex 6 elektronikus apexlokátorral mérjük. Így a csatornát egészen a gyökércsúcsig pontosan meg tudjuk tisztítani és le tudjuk zárni, ami a kezelés hosszú távú sikerének egyik kulcsa, és kevesebb röntgenfelvételre is szükség lehet.",
         ],
       },
+      ausztriaiUgyfeleknek: {
+        nav: "Ausztriai pácienseknek",
+        title: "Osztrák és burgenlandi páciensek fogászati ellátása Sopronban",
+        imageAlt: "A rendelő zárt, ingyenesen használható udvara a bejárattal",
+        imageCaption: "A soproni vasútállomás két percre van a rendelőtől.",
+        tagline: "Bécstől egy óra, a soproni vasútállomástól két perc.",
+        paragraphs: [
+          "Rendelőnk a magyar-osztrák határ közvetlen közelében, Sopronban található, ezért sok páciensünk érkezik Bécsből, Burgenlandból vagy a határ menti osztrák településekről.",
+          "A fogászati kezelések ára Ausztriában jellemzően jóval magasabb, mint Magyarországon, ezért egyre többen választják a határ menti utazást egy-egy nagyobb volumenű kezeléshez - implantációhoz, koronához, hídhoz vagy teljes fogpótláshoz -, ugyanazokkal az anyagokkal és sztenderdekkel, mint otthon.",
+        ],
+        highlights: [
+          {
+            title: "Németül beszélő csapat",
+            text: "Recepciósaink, orvosaink és asszisztenseink magyarul és németül egyaránt kommunikálnak, így a kezelés minden lépését anyanyelvén is elmagyarázzuk.",
+          },
+          {
+            title: "Kezelési terv és árajánlat utazás előtt",
+            text: "Küldje el panorámaröntgenjét vagy otthoni fogorvosa kezelési tervét postán vagy e-mailben, és utazás előtt pontos árajánlatot kap.",
+          },
+          {
+            title: "Ingyenes parkolás, a vasútállomás mellett",
+            text: "A rendelő zárt udvarában ingyenesen parkolhat, a soproni vasútállomás pedig közvetlenül mellettünk van - Ausztriából közvetlen vonattal is elérhető.",
+          },
+          {
+            title: "Részletes számla az egészségpénztárhoz",
+            text: "Minden kezelésről részletes számlát állítunk ki, amit a külföldi egészségpénztárak jellemzően elfogadnak a költségtérítéshez.",
+          },
+        ],
+        closing:
+          "Ha osztrák páciensként tervezi az utazást, írjon nekünk röntgenfelvételével - segítünk az időpont és az utazás megszervezésében is.",
+      },
     },
   },
   en: {
@@ -319,6 +350,37 @@ export const servicesResources = {
           "At our Sopron clinic, aesthetic fillings, inlays, onlays, and modern machine-assisted root canal treatment allow many damaged teeth to be preserved for the long term.",
           "During root canal treatment, we measure the exact length of the root canal with a VDW Raypex 6 electronic apex locator. This lets us clean and seal the canal precisely all the way to the root tip - one of the keys to a lasting result - and fewer X-rays may be needed.",
         ],
+      },
+      ausztriaiUgyfeleknek: {
+        nav: "Patients from Austria",
+        title: "Dental Care in Sopron for Patients from Austria",
+        imageAlt: "The clinic's enclosed, free-to-use courtyard with the entrance",
+        imageCaption: "Sopron railway station is two minutes from the clinic.",
+        tagline: "A quick trip from Vienna - no need to navigate it in a second language.",
+        paragraphs: [
+          "Vienna is home to a large international community - expats, diplomats, EU staff and remote workers - and for many of them, a dental appointment back home means doing it in German, in a system they don't fully know. Sopron is close enough to skip that: about an hour by car or train from Vienna, and our team runs the whole visit in English.",
+          "It also happens to be far cheaper. Treatments that add up quickly in Austria - implants, crowns, bridges, full restorations - cost noticeably less here, on the same materials and to the same standards, so the trip pays for itself on anything beyond a routine check-up.",
+        ],
+        highlights: [
+          {
+            title: "The whole visit in English",
+            text: "Reception, the dentist and the assistant all speak English, so you're never relying on guesswork or a translation app to understand your own treatment.",
+          },
+          {
+            title: "A quote before you commit to the trip",
+            text: "Email a panoramic X-ray or your current dentist's treatment plan and we'll send back a detailed, written quote - so you know the cost before you book anything.",
+          },
+          {
+            title: "Easy to reach without a car",
+            text: "Sopron station is a direct train ride from Vienna and sits right next to the clinic; if you do drive, parking in our courtyard is free.",
+          },
+          {
+            title: "Paperwork your insurer can use",
+            text: "Every treatment comes with a detailed invoice, in a format foreign insurers are used to processing for reimbursement claims.",
+          },
+        ],
+        closing:
+          "Based in Vienna and thinking about treatment here? Send over your X-ray and we'll help you plan the appointment and the trip around it.",
       },
     },
   },
@@ -479,6 +541,37 @@ export const servicesResources = {
           "Bei der Wurzelkanalbehandlung bestimmen wir die genaue Länge des Wurzelkanals mit dem elektronischen Apexlokator VDW Raypex 6. So können wir den Kanal präzise bis zur Wurzelspitze reinigen und verschließen - einer der Schlüssel für ein dauerhaftes Ergebnis -, und es sind unter Umständen weniger Röntgenaufnahmen nötig.",
         ],
       },
+      ausztriaiUgyfeleknek: {
+        nav: "Patienten aus Österreich",
+        title: "Zahnbehandlung in Sopron für Patienten aus Österreich",
+        imageAlt: "Der geschlossene, kostenlos nutzbare Innenhof der Praxis mit dem Eingang",
+        imageCaption: "Der Bahnhof Sopron liegt zwei Gehminuten von der Praxis entfernt.",
+        tagline: "Eine Autostunde von Wien, zwei Gehminuten vom Bahnhof Sopron.",
+        paragraphs: [
+          "Unsere Praxis liegt nur wenige Kilometer von der österreichischen Grenze entfernt - von Wien erreichen Sie uns mit dem Auto in etwa einer Stunde, aus dem Burgenland oft noch schneller, und mit dem Zug fahren Sie fast bis vor unsere Tür.",
+          "Viele unserer Patientinnen und Patienten kommen aus Wien, dem Burgenland und anderen Grenzregionen, weil Zahnbehandlungen in Ungarn - etwa Implantate, Kronen, Brücken oder Zahnersatz - bei gleichwertigen Materialien und Standards deutlich günstiger sind als in Österreich.",
+        ],
+        highlights: [
+          {
+            title: "Deutschsprachiges Team",
+            text: "Rezeption, Ärzte und Assistenz sprechen sowohl Ungarisch als auch Deutsch, sodass Sie jeden Schritt der Behandlung in Ihrer eigenen Sprache erklärt bekommen.",
+          },
+          {
+            title: "Kostenvoranschlag vor der Anreise",
+            text: "Schicken Sie uns Ihr Panorama-Röntgenbild oder den Behandlungsplan Ihres Hauszahnarztes per Post oder E-Mail - Sie erhalten einen detaillierten Kostenvoranschlag, bevor Sie reisen.",
+          },
+          {
+            title: "Kostenloses Parken direkt am Bahnhof",
+            text: "Sie parken kostenlos im geschlossenen Innenhof der Praxis. Der Bahnhof Sopron liegt direkt daneben, mit Direktverbindungen aus Österreich.",
+          },
+          {
+            title: "Detaillierte Rechnung für Ihre Krankenversicherung",
+            text: "Für jede Behandlung stellen wir eine detaillierte Rechnung aus, die ausländische Krankenversicherungen in der Regel zur Kostenerstattung akzeptieren.",
+          },
+        ],
+        closing:
+          "Planen Sie eine Behandlung bei uns aus Österreich? Schicken Sie uns Ihr Röntgenbild - wir helfen Ihnen gerne bei der Terminplanung und der Organisation Ihrer Anreise.",
+      },
     },
   },
   it: {
@@ -637,6 +730,37 @@ export const servicesResources = {
           "Nel nostro studio di Sopron, con otturazioni estetiche, inlay, onlay e una moderna cura canalare meccanizzata, molti denti danneggiati possono essere preservati a lungo termine.",
           "Durante la cura canalare misuriamo la lunghezza esatta del canale radicolare con il localizzatore apicale elettronico VDW Raypex 6. Così possiamo pulire e sigillare il canale con precisione fino all'apice della radice, uno dei fattori chiave per un risultato duraturo, e possono essere necessarie meno radiografie.",
         ],
+      },
+      ausztriaiUgyfeleknek: {
+        nav: "Pazienti dall'Austria",
+        title: "Cure dentistiche a Sopron per pazienti dall'Austria",
+        imageAlt: "Il cortile chiuso e gratuito dello studio con l'ingresso",
+        imageCaption: "La stazione di Sopron è a due minuti a piedi dallo studio.",
+        tagline: "A un'ora di auto da Vienna, a due minuti dalla stazione di Sopron.",
+        paragraphs: [
+          "Il nostro studio si trova a pochi chilometri dal confine austriaco, ed è per questo che riceviamo spesso pazienti che vivono o lavorano in Austria - a Vienna, nel Burgenland o nelle zone di confine - comprese molte famiglie italiane residenti lì.",
+          "Le cure dentistiche in Austria hanno costi generalmente molto più alti che in Ungheria: per questo sempre più pazienti scelgono di attraversare il confine per trattamenti importanti - impianti, corone, ponti o protesi complete - con gli stessi materiali e standard di qualità.",
+        ],
+        highlights: [
+          {
+            title: "Un team che parla tedesco (e ungherese)",
+            text: "La reception, i medici e gli assistenti comunicano in tedesco e ungherese, così ogni fase della cura viene spiegata in una lingua che conosce.",
+          },
+          {
+            title: "Piano di cura e preventivo prima del viaggio",
+            text: "Ci invii la sua panoramica dentale o il piano di cura del suo dentista di fiducia per posta o email: riceverà un preventivo dettagliato prima di partire.",
+          },
+          {
+            title: "Parcheggio gratuito accanto alla stazione",
+            text: "Può parcheggiare gratuitamente nel cortile chiuso dello studio; la stazione ferroviaria di Sopron è proprio accanto, con collegamenti diretti dall'Austria.",
+          },
+          {
+            title: "Fattura dettagliata per l'assicurazione",
+            text: "Rilasciamo una fattura dettagliata per ogni trattamento, che le assicurazioni sanitarie estere accettano generalmente per il rimborso.",
+          },
+        ],
+        closing:
+          "Sta pianificando un trattamento da noi arrivando dall'Austria? Ci invii la sua radiografia - saremo lieti di aiutarla a organizzare l'appuntamento e il viaggio.",
       },
     },
   },

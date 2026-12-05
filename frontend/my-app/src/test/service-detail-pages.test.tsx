@@ -8,7 +8,7 @@ vi.mock("react-i18next", () => ({
   useTranslation: () => ({
     t: (key: string, options?: ReturnObjectsOptions) => {
       if (!options?.returnObjects) return key;
-      if (key.endsWith(".cases") || key.endsWith(".steps")) {
+      if (key.endsWith(".cases") || key.endsWith(".steps") || key.endsWith(".highlights")) {
         return [
           { title: `${key}-0-title`, text: `${key}-0-text` },
           { title: `${key}-1-title`, text: `${key}-1-text` },
@@ -27,6 +27,7 @@ import { Page as ImplantologiaPage } from "../../pages/szolgaltatasaink/implanto
 import { Page as SzajsebeszetPage } from "../../pages/szolgaltatasaink/szajsebeszet/+Page";
 import { Page as EsztetikaiFogaszatPage } from "../../pages/szolgaltatasaink/esztetikai-fogaszat/+Page";
 import { Page as FogmegtartoKezelesekPage } from "../../pages/szolgaltatasaink/fogmegtarto-kezelesek/+Page";
+import { Page as AusztriaiUgyfeleknekPage } from "../../pages/szolgaltatasaink/ausztriai-ugyfeleknek/+Page";
 
 describe("Szolgáltatás aloldalak", () => {
   it("Implantológia: címet, bekezdéseket, eseteket/lépéseket és az időpontkérő e-mail CTA-t mutatja", () => {
@@ -73,6 +74,27 @@ describe("Szolgáltatás aloldalak", () => {
       "services.fogmegtartoKezelesek.title"
     );
     expect(screen.getByText("services.fogmegtartoKezelesek.paragraphs-0")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /home\.intro\.ctaButton/ })).toHaveAttribute(
+      "href",
+      expect.stringMatching(/^mailto:info@alpha-dent\.eu\?subject=/)
+    );
+  });
+
+  it("Ausztriai ügyfeleknek: címet, bekezdéseket, kiemeléseket és az időpontkérő e-mail CTA-t mutatja", () => {
+    render(<AusztriaiUgyfeleknekPage />);
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
+      "services.ausztriaiUgyfeleknek.title"
+    );
+    expect(
+      screen.getByText("services.ausztriaiUgyfeleknek.paragraphs-0")
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText("services.ausztriaiUgyfeleknek.highlights-0-title")
+    ).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "← servicesHub.title" })).toHaveAttribute(
+      "href",
+      "/hu/szolgaltatasaink"
+    );
     expect(screen.getByRole("link", { name: /home\.intro\.ctaButton/ })).toHaveAttribute(
       "href",
       expect.stringMatching(/^mailto:info@alpha-dent\.eu\?subject=/)
