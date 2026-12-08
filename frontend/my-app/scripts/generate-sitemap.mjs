@@ -26,7 +26,7 @@ const CONTENT_SOURCES = {
   "/szolgaltatasaink/ausztriai-ugyfeleknek": ["lib/i18n/services.ts"],
   "/galeria": ["lib/i18n/gallery.ts", "lib/gallery.ts"],
   "/kerdesek": ["lib/i18n/faq.ts"],
-  "/kapcsolat": ["lib/i18n/contact.ts", "lib/clinic-info.ts", "lib/opening-hours.ts"],
+  "/kapcsolat": ["lib/i18n/contact.ts", "lib/clinic-info.ts"],
   "/adatkezelesi-tajekoztato": ["lib/privacy-policy.ts", "lib/clinic-info.ts"],
 };
 

@@ -1,6 +1,5 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { usePageContext } from "vike-react/usePageContext";
 import { CtaButton } from "../../components/ui/cta-button";
 import { PageContainer } from "../../components/ui/page-container";
 import { RevealGroup } from "../../components/ui/reveal-section";
@@ -8,8 +7,6 @@ import { ServiceImage } from "../../components/ui/service-image";
 import { SocialLink, SocialSoonNote } from "../../components/ui/social-link";
 import { TextImageReveal } from "../../components/ui/text-image-reveal";
 import { CLINIC, CLINIC_ADDRESS_LINE } from "../../lib/clinic-info";
-import { formatClockTime, weekdayName, WEEKLY_HOURS } from "../../lib/opening-hours";
-import { useOpenStatus } from "../../lib/use-open-status";
 import { cn } from "../../lib/utils";
 
 const CONTACT_INFO = {
@@ -55,8 +52,6 @@ const PARKING_IMAGE =
 
 function Page() {
   const { t } = useTranslation();
-  const { locale } = usePageContext();
-  const { todayWeekday } = useOpenStatus();
 
   return (
     <PageContainer data-analytics-place="contact-page" className="py-10 md:py-14 space-y-10 md:space-y-12">
@@ -99,7 +94,7 @@ function Page() {
         </TextImageReveal>
 
         {/* Desktop: a 3x3 grid - the parking card (with a photo of the gate)
-            fills two columns and two rows, opening hours the third column,
+            fills two columns and two rows, the by-appointment-only notice the third column,
             and the three small cards the bottom row. */}
         <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {/* First card: the address is in the map button above, and parking is
@@ -124,29 +119,9 @@ function Page() {
 
           <article className="rounded-xl border border-brand-border bg-brand-surface/60 p-5 lg:row-span-2">
             <h2 className="mb-2 text-sm uppercase tracking-[0.2em] text-brand-gold-light">
-              {t("openingHours.title")}
+              {t("appointmentOnly.title")}
             </h2>
-            <dl className="space-y-1 text-sm">
-              {WEEKLY_HOURS.map((hours, weekday) => {
-                const name = weekdayName(weekday, locale);
-                return (
-                  <div
-                    key={weekday}
-                    className={cn(
-                      "flex justify-between gap-4",
-                      weekday === todayWeekday ? "font-semibold text-brand-gold-light" : "text-white"
-                    )}
-                  >
-                    <dt>{name.charAt(0).toLocaleUpperCase(locale) + name.slice(1)}</dt>
-                    <dd>
-                      {hours
-                        ? `${formatClockTime(hours[0])}–${formatClockTime(hours[1])}`
-                        : t("openingHours.closed")}
-                    </dd>
-                  </div>
-                );
-              })}
-            </dl>
+            <p className="text-sm leading-relaxed text-white">{t("appointmentOnly.message")}</p>
           </article>
 
           <article className="rounded-xl border border-brand-border bg-brand-surface/60 p-5">

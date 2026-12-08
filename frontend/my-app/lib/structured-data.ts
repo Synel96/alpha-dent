@@ -6,37 +6,11 @@ import { FAQ_QUESTIONS } from "./faq-topics";
 import { servicesResources } from "./i18n/services";
 import { pageMeta } from "./i18n/meta";
 import { DEFAULT_LOCALE, type Locale } from "./locale";
-import { WEEKLY_HOURS } from "./opening-hours";
 import { absoluteLocalizedUrl, absoluteUrl, ogImageUrl, SITE_URL } from "./seo";
 import { SERVICE_PATHS, SERVICE_SLUGS } from "./service-cards";
 
-const SCHEMA_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"] as const;
-
-const hhmm = (minutes: number) =>
-  `${String(Math.floor(minutes / 60)).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
-
-// Built from the same WEEKLY_HOURS as the hero's open/closed badge, so the
-// two can't disagree. Days with identical hours share one entry.
-export function openingHoursSpecification() {
-  const groups = new Map<string, { opens: string; closes: string; days: string[] }>();
-  WEEKLY_HOURS.forEach((hours, index) => {
-    if (!hours) return;
-    const [open, close] = hours;
-    const key = `${open}-${close}`;
-    const group = groups.get(key) ?? { opens: hhmm(open), closes: hhmm(close), days: [] };
-    group.days.push(SCHEMA_DAYS[index]);
-    groups.set(key, group);
-  });
-  return [...groups.values()].map(({ opens, closes, days }) => ({
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: days,
-    opens,
-    closes,
-  }));
-}
-
 // schema.org markup for Google: a Dentist (a LocalBusiness subtype) with
-// address, coordinates, phone and opening hours - the data local search
+// address, coordinates and phone - the data local search
 // ("fogászat Sopron", "Zahnarzt Sopron") is matched against - plus the
 // WebSite it belongs to.
 export function clinicStructuredData(locale: Locale) {
@@ -71,7 +45,6 @@ export function clinicStructuredData(locale: Locale) {
         },
         hasMap: CLINIC.mapUrl,
         areaServed: { "@type": "City", name: CLINIC.city },
-        openingHoursSpecification: openingHoursSpecification(),
         amenityFeature: {
           "@type": "LocationFeatureSpecification",
           name: contactResources[locale].contactPage.parking,

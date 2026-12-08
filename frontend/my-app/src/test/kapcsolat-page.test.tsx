@@ -54,13 +54,11 @@ describe("Kapcsolat oldal", () => {
     );
   });
 
-  it("megjeleníti a heti nyitvatartást: hétfőn és vasárnap zárva, szombaton 8–13", () => {
+  it("nyitvatartás helyett az előzetes időpont-egyeztetés szükségességét jelzi", () => {
     render(<Page />);
-    expect(screen.getByText("openingHours.title")).toBeInTheDocument();
-    expect(screen.getByText("Hétfő")).toBeInTheDocument();
-    expect(screen.getAllByText("8:00–17:00")).toHaveLength(4);
-    expect(screen.getAllByText("8:00–13:00")).toHaveLength(1);
-    expect(screen.getAllByText("openingHours.closed")).toHaveLength(2);
+    expect(screen.getByRole("heading", { name: "appointmentOnly.title" })).toBeInTheDocument();
+    expect(screen.getByText("appointmentOnly.message")).toBeInTheDocument();
+    expect(screen.queryByText("Hétfő")).not.toBeInTheDocument();
   });
 
   it("nincs külön mobil, email, cím és GPS kártya (ezek a felső gombokban vannak)", () => {

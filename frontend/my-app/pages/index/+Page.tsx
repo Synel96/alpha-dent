@@ -20,7 +20,7 @@ import { usePageContext } from "vike-react/usePageContext";
 import { AutoGallery } from "../../components/ui/auto-gallery";
 import { ClinicHighlights } from "../../components/ui/clinic-highlights";
 import { Hero } from "../../components/ui/hero";
-import { OpenStatusCard } from "../../components/ui/open-status";
+import { AppointmentNoticeCard } from "../../components/ui/appointment-notice";
 import { CtaButton, GHOST_BUTTON_CLASS } from "../../components/ui/cta-button";
 import { PageContainer } from "../../components/ui/page-container";
 import { PillBadge } from "../../components/ui/pill-badge";
@@ -101,7 +101,7 @@ function Page() {
             {t("home.hero.call")}
           </a>
         }
-        aside={<OpenStatusCard />}
+        aside={<AppointmentNoticeCard />}
       />
 
       {/* Intro */}

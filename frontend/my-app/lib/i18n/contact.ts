@@ -24,19 +24,10 @@ export const contactResources = {
         sendEmail: "Email küldése",
       },
     },
-    openingHours: {
-      title: "Nyitvatartás",
-      closed: "Zárva",
-      openNow: "Most nyitva",
-      closedNow: "Jelenleg zárva",
-      openUntil: "ma {{time}}-ig",
-      opensToday: "Nyitás: ma {{time}}",
-      opensTomorrow: "Nyitás: holnap {{time}}",
-      opensOn: "Nyitás: {{day}} {{time}}",
-      openMessage:
-        "Keressen minket bizalommal telefonon! Ha épp nem tudjuk fogadni a hívását, írjon nekünk e-mailt, és mihamarabb válaszolunk.",
-      closedMessage:
-        "Rendelési időn kívül is fogadjuk hívását napközben. Ha telefonon nem sikerül elérnie minket, írjon e-mailt, és hamarosan válaszolunk!",
+    appointmentOnly: {
+      title: "Csak előzetes időpont-egyeztetéssel",
+      message:
+        "Rendelőnkben kizárólag előre egyeztetett időpontban fogadjuk pácienseinket. Kérjük, mielőtt hozzánk jön, mindenképpen egyeztessen velünk időpontot telefonon vagy e-mailben.",
     },
   },
   en: {
@@ -64,18 +55,10 @@ export const contactResources = {
         sendEmail: "Send email",
       },
     },
-    openingHours: {
-      title: "Opening hours",
-      closed: "Closed",
-      openNow: "Open now",
-      closedNow: "Currently closed",
-      openUntil: "until {{time}} today",
-      opensToday: "Opens today at {{time}}",
-      opensTomorrow: "Opens tomorrow at {{time}}",
-      opensOn: "Opens {{day}} at {{time}}",
-      openMessage: "Feel free to give us a call! If you can't reach us, send us an email.",
-      closedMessage:
-        "We also take calls during the day outside opening hours. If you can't reach us by phone, send us an email and we'll get back to you soon.",
+    appointmentOnly: {
+      title: "By appointment only",
+      message:
+        "We see patients by prior appointment only. Please be sure to arrange an appointment with us by phone or email before you come.",
     },
   },
   de: {
@@ -103,18 +86,10 @@ export const contactResources = {
         sendEmail: "Email senden",
       },
     },
-    openingHours: {
-      title: "Öffnungszeiten",
-      closed: "Geschlossen",
-      openNow: "Jetzt geöffnet",
-      closedNow: "Derzeit geschlossen",
-      openUntil: "heute bis {{time}} Uhr",
-      opensToday: "Öffnet heute um {{time}} Uhr",
-      opensTomorrow: "Öffnet morgen um {{time}} Uhr",
-      opensOn: "Öffnet am {{day}} um {{time}} Uhr",
-      openMessage: "Rufen Sie uns gerne an! Wenn Sie uns nicht erreichen, schreiben Sie uns eine E-Mail.",
-      closedMessage:
-        "Auch außerhalb der Öffnungszeiten nehmen wir tagsüber Anrufe entgegen. Wenn Sie uns telefonisch nicht erreichen, schreiben Sie uns eine E-Mail – wir melden uns bald.",
+    appointmentOnly: {
+      title: "Nur nach vorheriger Terminvereinbarung",
+      message:
+        "Wir behandeln ausschließlich nach vorheriger Terminvereinbarung. Bitte vereinbaren Sie unbedingt vor Ihrem Besuch telefonisch oder per E-Mail einen Termin mit uns.",
     },
   },
   it: {
@@ -142,18 +117,10 @@ export const contactResources = {
         sendEmail: "Invia email",
       },
     },
-    openingHours: {
-      title: "Orari di apertura",
-      closed: "Chiuso",
-      openNow: "Aperto ora",
-      closedNow: "Attualmente chiuso",
-      openUntil: "oggi fino alle {{time}}",
-      opensToday: "Apre oggi alle {{time}}",
-      opensTomorrow: "Apre domani alle {{time}}",
-      opensOn: "Apre {{day}} alle {{time}}",
-      openMessage: "Non esiti a chiamarci! Se non riesce a raggiungerci, ci scriva un'e-mail.",
-      closedMessage:
-        "Anche fuori orario rispondiamo alle chiamate durante il giorno. Se non riesce a raggiungerci per telefono, ci scriva un'e-mail: le risponderemo presto.",
+    appointmentOnly: {
+      title: "Solo su appuntamento",
+      message:
+        "Riceviamo i pazienti esclusivamente su appuntamento. La preghiamo di fissare sempre un appuntamento con noi per telefono o via e-mail prima di venire.",
     },
   },
 } as const;

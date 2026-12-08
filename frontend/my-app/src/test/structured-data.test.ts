@@ -6,7 +6,6 @@ import {
   breadcrumbStructuredData,
   clinicStructuredData,
   faqStructuredData,
-  openingHoursSpecification,
   pageStructuredData,
   serializeJsonLd,
 } from "../../lib/structured-data";
@@ -33,21 +32,8 @@ describe("schema.org strukturált adat", () => {
     expect(dentist.sameAs).toEqual(CLINIC.socialProfiles);
   });
 
-  it("a nyitvatartást ugyanabból az adatból számolja, mint a hero nyitva/zárva jelzése", () => {
-    expect(openingHoursSpecification()).toEqual([
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Tuesday", "Wednesday", "Thursday", "Friday"],
-        opens: "08:00",
-        closes: "17:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Saturday"],
-        opens: "08:00",
-        closes: "13:00",
-      },
-    ]);
+  it("nem ad meg nyitvatartást (a rendelő csak előzetes időpont-egyeztetéssel fogad)", () => {
+    expect(dentist).not.toHaveProperty("openingHoursSpecification");
   });
 
   it("jelzi a Google-nek az ingyenes parkolást, a nyelvnek megfelelő szöveggel", () => {

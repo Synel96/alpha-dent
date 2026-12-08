@@ -76,7 +76,7 @@ export const metaResources = {
         contact: {
           title: "Kapcsolat – fogászat Sopron, Arany János u. 13. | Alphadent",
           description:
-            "Alphadent fogászat: 9400 Sopron, Arany János u. 13. Telefon: +36 20 80 80 600, e-mail: info@alpha-dent.eu. Nyitva keddtől péntekig 8–17, szombaton 8–13 óráig.",
+            "Alphadent fogászat: 9400 Sopron, Arany János u. 13. Telefon: +36 20 80 80 600, e-mail: info@alpha-dent.eu. Kizárólag előzetes időpont-egyeztetéssel.",
         },
         privacy: {
           title: "Adatkezelési tájékoztató | Alphadent",
@@ -142,7 +142,7 @@ export const metaResources = {
         contact: {
           title: "Contact – Dentist in Sopron, Arany János u. 13. | Alphadent",
           description:
-            "Alphadent dental clinic: 9400 Sopron, Arany János u. 13., Hungary. Phone: +36 20 80 80 600, e-mail: info@alpha-dent.eu. Open Tue–Fri 8am–5pm, Sat 8am–1pm.",
+            "Alphadent dental clinic: 9400 Sopron, Arany János u. 13., Hungary. Phone: +36 20 80 80 600, e-mail: info@alpha-dent.eu. By appointment only.",
         },
         privacy: {
           title: "Privacy Policy | Alphadent",
@@ -208,7 +208,7 @@ export const metaResources = {
         contact: {
           title: "Kontakt – Zahnarzt in Sopron, Arany János u. 13. | Alphadent",
           description:
-            "Alphadent Zahnklinik: 9400 Sopron, Arany János u. 13., Ungarn. Telefon: +36 20 80 80 600, E-Mail: info@alpha-dent.eu. Geöffnet Di–Fr 8–17 Uhr, Sa 8–13 Uhr.",
+            "Alphadent Zahnklinik: 9400 Sopron, Arany János u. 13., Ungarn. Telefon: +36 20 80 80 600, E-Mail: info@alpha-dent.eu. Nur nach vorheriger Terminvereinbarung.",
         },
         privacy: {
           title: "Datenschutzerklärung | Alphadent",
@@ -274,7 +274,7 @@ export const metaResources = {
         contact: {
           title: "Contatti – dentista a Sopron, Arany János u. 13. | Alphadent",
           description:
-            "Clinica dentale Alphadent: 9400 Sopron, Arany János u. 13., Ungheria. Telefono: +36 20 80 80 600, e-mail: info@alpha-dent.eu. Aperti mar–ven 8–17, sab 8–13.",
+            "Clinica dentale Alphadent: 9400 Sopron, Arany János u. 13., Ungheria. Telefono: +36 20 80 80 600, e-mail: info@alpha-dent.eu. Solo su appuntamento.",
         },
         privacy: {
           title: "Informativa sulla privacy | Alphadent",
