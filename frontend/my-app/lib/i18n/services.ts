@@ -156,7 +156,7 @@ export const servicesResources = {
         imageAlt: "Meleg guttaperchás gyökértömő készülék két kézidarabbal egy fogorvosi rendelőben",
         tagline: "Amit lehet, megpróbálunk megmenteni.",
         paragraphs: [
-          "Egy saját fog általában érték. Ezért ha a fog állapota lehetővé teszi, elsődleges célunk annak megtartása.",
+          "A saját fog pótolhatatlan érték. Ezért ha a fog állapota lehetővé teszi, elsődleges célunk annak megtartása.",
           "Soproni rendelőnkben esztétikus tömések, inlayek, onlayek és korszerű gépi gyökérkezelés segítségével számos károsodott fog hosszú távon is megőrizhető.",
           "Gyökérkezelésnél a gyökércsatorna pontos hosszát VDW Raypex 6 elektronikus apexlokátorral mérjük. Így a csatornát egészen a gyökércsúcsig pontosan meg tudjuk tisztítani és le tudjuk zárni, ami a kezelés hosszú távú sikerének egyik kulcsa, és kevesebb röntgenfelvételre is szükség lehet.",
         ],
@@ -165,7 +165,7 @@ export const servicesResources = {
         nav: "Ausztriai pácienseknek",
         title: "Osztrák és burgenlandi páciensek fogászati ellátása Sopronban",
         imageAlt: "A rendelő zárt, ingyenesen használható udvara a bejárattal",
-        imageCaption: "A soproni vasútállomás két percre van a rendelőtől.",
+        imageCaption: "Ingyenes parkolás a rendelő zárt udvarában.",
         tagline: "Bécstől egy óra, a soproni vasútállomástól két perc.",
         paragraphs: [
           "Rendelőnk a magyar-osztrák határ közvetlen közelében, Sopronban található, ezért sok páciensünk érkezik Bécsből, Burgenlandból vagy a határ menti osztrák településekről.",
@@ -178,7 +178,7 @@ export const servicesResources = {
           },
           {
             title: "Kezelési terv és árajánlat utazás előtt",
-            text: "Küldje el panorámaröntgenjét vagy otthoni fogorvosa kezelési tervét postán vagy e-mailben, és utazás előtt pontos árajánlatot kap.",
+            text: "Küldje el panorámaröntgenjét vagy otthoni fogorvosa kezelési tervét e-mailben, és utazás előtt részletes árajánlatot kap.",
           },
           {
             title: "Ingyenes parkolás, a vasútállomás mellett",
@@ -346,7 +346,7 @@ export const servicesResources = {
         imageAlt: "Warm gutta-percha root canal filling unit with two handpieces in a dental surgery",
         tagline: "Whatever can be saved, we try to save.",
         paragraphs: [
-          "Your own natural tooth is generally worth preserving. That's why, whenever the tooth's condition allows it, our primary goal is to keep it.",
+          "Your own natural tooth is always worth preserving. That's why, whenever the tooth's condition allows it, our primary goal is to keep it.",
           "At our Sopron clinic, aesthetic fillings, inlays, onlays, and modern machine-assisted root canal treatment allow many damaged teeth to be preserved for the long term.",
           "During root canal treatment, we measure the exact length of the root canal with a VDW Raypex 6 electronic apex locator. This lets us clean and seal the canal precisely all the way to the root tip - one of the keys to a lasting result - and fewer X-rays may be needed.",
         ],
@@ -355,7 +355,7 @@ export const servicesResources = {
         nav: "Patients from Austria",
         title: "Dental Care in Sopron for Patients from Austria",
         imageAlt: "The clinic's enclosed, free-to-use courtyard with the entrance",
-        imageCaption: "Sopron railway station is two minutes from the clinic.",
+        imageCaption: "Free parking in the clinic's enclosed courtyard.",
         tagline: "A quick trip from Vienna - no need to navigate it in a second language.",
         paragraphs: [
           "Vienna is home to a large international community - expats, diplomats, EU staff and remote workers - and for many of them, a dental appointment back home means doing it in German, in a system they don't fully know. Sopron is close enough to skip that: about an hour by car or train from Vienna, and our team runs the whole visit in English.",
@@ -536,7 +536,7 @@ export const servicesResources = {
         imageAlt: "Gerät zur Wurzelfüllung mit warmer Guttapercha mit zwei Handstücken in einer Zahnarztpraxis",
         tagline: "Was sich retten lässt, versuchen wir zu retten.",
         paragraphs: [
-          "Ein eigener Zahn ist in der Regel wertvoll. Erlaubt es der Zustand des Zahns, ist unser vorrangiges Ziel deshalb, ihn zu erhalten.",
+          "Ein eigener Zahn ist durch nichts zu ersetzen. Erlaubt es der Zustand des Zahns, ist unser vorrangiges Ziel deshalb, ihn zu erhalten.",
           "In unserer Praxis in Sopron lassen sich mit ästhetischen Füllungen, Inlays, Onlays und moderner maschineller Wurzelkanalbehandlung viele geschädigte Zähne langfristig erhalten.",
           "Bei der Wurzelkanalbehandlung bestimmen wir die genaue Länge des Wurzelkanals mit dem elektronischen Apexlokator VDW Raypex 6. So können wir den Kanal präzise bis zur Wurzelspitze reinigen und verschließen - einer der Schlüssel für ein dauerhaftes Ergebnis -, und es sind unter Umständen weniger Röntgenaufnahmen nötig.",
         ],
@@ -545,7 +545,7 @@ export const servicesResources = {
         nav: "Patienten aus Österreich",
         title: "Zahnbehandlung in Sopron für Patienten aus Österreich",
         imageAlt: "Der geschlossene, kostenlos nutzbare Innenhof der Praxis mit dem Eingang",
-        imageCaption: "Der Bahnhof Sopron liegt zwei Gehminuten von der Praxis entfernt.",
+        imageCaption: "Kostenlose Parkplätze im geschlossenen Innenhof der Praxis.",
         tagline: "Eine Autostunde von Wien, zwei Gehminuten vom Bahnhof Sopron.",
         paragraphs: [
           "Unsere Praxis liegt nur wenige Kilometer von der österreichischen Grenze entfernt - von Wien erreichen Sie uns mit dem Auto in etwa einer Stunde, aus dem Burgenland oft noch schneller, und mit dem Zug fahren Sie fast bis vor unsere Tür.",
@@ -558,7 +558,7 @@ export const servicesResources = {
           },
           {
             title: "Kostenvoranschlag vor der Anreise",
-            text: "Schicken Sie uns Ihr Panorama-Röntgenbild oder den Behandlungsplan Ihres Hauszahnarztes per Post oder E-Mail - Sie erhalten einen detaillierten Kostenvoranschlag, bevor Sie reisen.",
+            text: "Schicken Sie uns Ihr Panorama-Röntgenbild oder den Behandlungsplan Ihres Hauszahnarztes per E-Mail - Sie erhalten einen detaillierten Kostenvoranschlag, bevor Sie reisen.",
           },
           {
             title: "Kostenloses Parken direkt am Bahnhof",
@@ -577,7 +577,7 @@ export const servicesResources = {
   it: {
     servicesHub: {
       eyebrow: "Servizi",
-      title: "Su cosa puoi contare da noi",
+      title: "Su cosa può contare da noi",
       heading: "Servizi odontoiatrici a Sopron",
       intro: "Nel nostro studio dentistico di Sopron, a due passi dal confine austriaco, offriamo tutto sotto lo stesso tetto, dall'implantologia ai trattamenti conservativi. Scelga l'argomento che Le interessa e scopra nel dettaglio quell'area di cura.",
       toolkitTitle: "Attrezzature all'avanguardia",
@@ -726,7 +726,7 @@ export const servicesResources = {
         imageAlt: "Apparecchio per l'otturazione canalare con guttaperca calda, con due manipoli, in uno studio dentistico",
         tagline: "Ciò che si può salvare, cerchiamo di salvarlo.",
         paragraphs: [
-          "Un dente naturale ha generalmente un valore. Per questo, se le condizioni del dente lo consentono, il nostro obiettivo primario è preservarlo.",
+          "Un dente naturale ha un valore insostituibile. Per questo, se le condizioni del dente lo consentono, il nostro obiettivo primario è preservarlo.",
           "Nel nostro studio di Sopron, con otturazioni estetiche, inlay, onlay e una moderna cura canalare meccanizzata, molti denti danneggiati possono essere preservati a lungo termine.",
           "Durante la cura canalare misuriamo la lunghezza esatta del canale radicolare con il localizzatore apicale elettronico VDW Raypex 6. Così possiamo pulire e sigillare il canale con precisione fino all'apice della radice, uno dei fattori chiave per un risultato duraturo, e possono essere necessarie meno radiografie.",
         ],
@@ -735,7 +735,7 @@ export const servicesResources = {
         nav: "Pazienti dall'Austria",
         title: "Cure dentistiche a Sopron per pazienti dall'Austria",
         imageAlt: "Il cortile chiuso e gratuito dello studio con l'ingresso",
-        imageCaption: "La stazione di Sopron è a due minuti a piedi dallo studio.",
+        imageCaption: "Parcheggio gratuito nel cortile chiuso dello studio.",
         tagline: "A un'ora di auto da Vienna, a due minuti dalla stazione di Sopron.",
         paragraphs: [
           "Il nostro studio si trova a pochi chilometri dal confine austriaco, ed è per questo che riceviamo spesso pazienti che vivono o lavorano in Austria - a Vienna, nel Burgenland o nelle zone di confine - comprese molte famiglie italiane residenti lì.",
@@ -748,7 +748,7 @@ export const servicesResources = {
           },
           {
             title: "Piano di cura e preventivo prima del viaggio",
-            text: "Ci invii la sua panoramica dentale o il piano di cura del suo dentista di fiducia per posta o email: riceverà un preventivo dettagliato prima di partire.",
+            text: "Ci invii la sua panoramica dentale o il piano di cura del suo dentista di fiducia via email: riceverà un preventivo dettagliato prima di partire.",
           },
           {
             title: "Parcheggio gratuito accanto alla stazione",

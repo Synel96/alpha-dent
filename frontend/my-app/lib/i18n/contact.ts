@@ -95,9 +95,9 @@ export const contactResources = {
   it: {
     contactPage: {
       eyebrow: "Contatti",
-      title: "Fai il primo passo verso il tuo sorriso.",
+      title: "Faccia il primo passo verso il Suo sorriso.",
       intro:
-        "Durante la prima consulenza valutiamo la situazione, rispondiamo alle tue domande e ti mostriamo le possibili direzioni di trattamento. Il nostro studio di Sopron si trova proprio al confine con l'Austria, accanto alla stazione ferroviaria; chi arriva in auto trova parcheggio gratuito nel nostro cortile chiuso.",
+        "Durante la prima consulenza valutiamo la situazione, rispondiamo alle Sue domande e Le mostriamo le possibili direzioni di trattamento. Il nostro studio di Sopron si trova proprio al confine con l'Austria, accanto alla stazione ferroviaria; chi arriva in auto trova parcheggio gratuito nel nostro cortile chiuso.",
       imageAlt: "Logo Alphadent",
       languages: "Ungherese • Tedesco • Inglese",
       parking: "Parcheggio gratuito per i nostri pazienti nel cortile chiuso dello studio.",

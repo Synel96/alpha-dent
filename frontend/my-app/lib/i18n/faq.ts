@@ -27,7 +27,7 @@ export const faqResources = {
         q2: {
           question: "Mennyibe kerül a fogászati beavatkozás?",
           answer:
-            "A pontos ár mindig az egyéni kezelési tervtől és a választott megoldástól függ, mert a költségek a kezelés típusa, mértéke és a felhasznált anyagok szerint különböznek. Részletes kezelési tervet és árajánlatot kaphat e-mailen vagy postán: ehhez csupán egy panorámaröntgent kell küldenie, vagy az otthoni fogorvosa kezelési tervét.",
+            "A pontos ár mindig az egyéni kezelési tervtől és a választott megoldástól függ, mert a költségek a kezelés típusa, mértéke és a felhasznált anyagok szerint különböznek. Részletes kezelési tervet és árajánlatot kaphat e-mailben: ehhez csupán egy panorámaröntgent kell küldenie, vagy az otthoni fogorvosa kezelési tervét.",
         },
         q3: {
           question: "Mennyi és milyen gyakori kezelésre van szükségem?",
@@ -126,7 +126,7 @@ export const faqResources = {
         q2: {
           question: "How much does a dental procedure cost?",
           answer:
-            "The exact price always depends on your individual treatment plan and the chosen solution, as costs vary by treatment type, complexity and materials used. You can receive a detailed treatment plan and quotation by email or post: you only need to send a panoramic X-ray or your home dentist's treatment plan.",
+            "The exact price always depends on your individual treatment plan and the chosen solution, as costs vary by treatment type, complexity and materials used. You can receive a detailed treatment plan and quotation by email: you only need to send a panoramic X-ray or your home dentist's treatment plan.",
         },
         q3: {
           question: "How many treatments will I need and how often?",
@@ -225,7 +225,7 @@ export const faqResources = {
         q2: {
           question: "Wie viel kostet eine zahnärztliche Behandlung?",
           answer:
-            "Der genaue Preis hängt immer vom individuellen Behandlungsplan und der gewählten Lösung ab, denn die Kosten richten sich nach Art und Umfang der Behandlung sowie nach dem Material. Einen detaillierten Behandlungsplan mit Kostenvoranschlag erhalten Sie per E-Mail oder Post: Dafür genügt ein Panoramaröntgen oder der Behandlungsplan Ihres Hauszahnarztes.",
+            "Der genaue Preis hängt immer vom individuellen Behandlungsplan und der gewählten Lösung ab, denn die Kosten richten sich nach Art und Umfang der Behandlung sowie nach dem Material. Einen detaillierten Behandlungsplan mit Kostenvoranschlag erhalten Sie per E-Mail: Dafür genügt ein Panoramaröntgen oder der Behandlungsplan Ihres Hauszahnarztes.",
         },
         q3: {
           question: "Wie viele Behandlungen brauche ich und in welchen Abständen?",
@@ -307,7 +307,7 @@ export const faqResources = {
       imageAlt: "La luminosa sala d'attesa di Alphadent con divano in pelle",
       ctaTitle: "Non ha trovato la risposta?",
       ctaDescription: "Ci contatti e la aiuteremo subito.",
-      ctaButton: "Contattaci",
+      ctaButton: "Ci contatti",
       topicsLabel: "Argomenti",
       topics: {
         location: { title: "Come raggiungerci e parcheggio" },
@@ -324,7 +324,7 @@ export const faqResources = {
         q2: {
           question: "Quanto costa un intervento dentistico?",
           answer:
-            "Il prezzo esatto dipende sempre dal piano di trattamento individuale e dalla soluzione scelta, perché i costi variano in base al tipo di trattamento, alla sua complessità e ai materiali utilizzati. Può ricevere un piano di trattamento dettagliato e un preventivo via email o per posta: basta inviarci una radiografia panoramica o il piano del Suo dentista.",
+            "Il prezzo esatto dipende sempre dal piano di trattamento individuale e dalla soluzione scelta, perché i costi variano in base al tipo di trattamento, alla sua complessità e ai materiali utilizzati. Può ricevere un piano di trattamento dettagliato e un preventivo via email: basta inviarci una radiografia panoramica o il piano del Suo dentista.",
         },
         q3: {
           question: "Quanti trattamenti mi servono e con quale frequenza?",

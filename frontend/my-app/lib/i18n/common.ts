@@ -255,7 +255,7 @@ export const commonResources = {
       comingSoon: {
         eyebrow: "In Kürze",
         description:
-          "Wir arbeiten an dieser Seite, der Inhalt ist bald verfügbar. Bei Fragen erreichst du uns in der Zwischenzeit über unsere Kontaktseite.",
+          "Wir arbeiten an dieser Seite, der Inhalt ist bald verfügbar. Bei Fragen erreichen Sie uns in der Zwischenzeit über unsere Kontaktseite.",
       },
     },
     home: {
@@ -296,7 +296,7 @@ export const commonResources = {
       },
       servicesTeaser: {
         eyebrow: "Unsere Leistungen",
-        title: "Worauf du bei uns zählen kannst",
+        title: "Worauf Sie bei uns zählen können",
         moreLink: "Alle Leistungen",
       },
       contact: {
@@ -360,7 +360,7 @@ export const commonResources = {
       comingSoon: {
         eyebrow: "Prossimamente",
         description:
-          "Stiamo lavorando a questa pagina, il contenuto sarà presto disponibile. Nel frattempo, contattaci pure tramite la pagina Contatti.",
+          "Stiamo lavorando a questa pagina, il contenuto sarà presto disponibile. Nel frattempo, ci contatti pure tramite la pagina Contatti.",
       },
     },
     home: {
@@ -368,14 +368,14 @@ export const commonResources = {
         motto: "«Un bel sorriso non è solo un desiderio estetico, ma anche la chiave della salute.»",
         brandLine: "Clinica dentale Sopron",
         since: "A Sopron dal 1996",
-        call: "Chiamaci",
+        call: "Ci chiami",
       },
       intro: {
         eyebrow: "Odontoiatria completa",
         title: "Odontoiatria moderna, chirurgia orale e laboratorio odontotecnico a Sopron",
         description:
           "Che si tratti di un singolo dente mancante, di una protesi completa, di un intervento di chirurgia orale o di un trattamento estetico, il nostro obiettivo è sempre lo stesso: un sorriso sano, naturale e duraturo. In Alphadent uniamo decenni di esperienza professionale alla tecnologia più moderna e a un laboratorio odontotecnico interno, sostenuti da un team di 15 specialisti.",
-        ctaButton: "Richiedi un appuntamento",
+        ctaButton: "Richieda un appuntamento",
       },
       whyUs: {
         eyebrow: "Chi siamo",
@@ -393,7 +393,7 @@ export const commonResources = {
       },
       mission: {
         eyebrow: "Il nostro approccio",
-        title: "Non curiamo solo i tuoi denti. Vediamo il tuo sorriso nel suo insieme.",
+        title: "Non curiamo solo i Suoi denti. Vediamo il Suo sorriso nel suo insieme.",
         paragraphs: [
           "Un problema odontoiatrico raramente riguarda un solo dente. Può influire sulla masticazione, sulla fonazione, sulla fiducia in sé stessi e sul modo in cui si desidera sorridere.",
           "Per questo, da noi, ogni trattamento inizia con un piano personalizzato. Esaminiamo la situazione di partenza, discutiamo le possibilità e cerchiamo insieme la soluzione migliore per te.",
@@ -401,13 +401,13 @@ export const commonResources = {
       },
       servicesTeaser: {
         eyebrow: "I nostri servizi",
-        title: "Su cosa puoi contare da noi",
+        title: "Su cosa può contare da noi",
         moreLink: "Tutti i servizi",
       },
       contact: {
-        title: "Fai il primo passo verso il tuo sorriso.",
+        title: "Faccia il primo passo verso il Suo sorriso.",
         intro:
-          "Durante la prima consulenza valutiamo la situazione, rispondiamo alle tue domande e ti mostriamo le possibili direzioni di trattamento.",
+          "Durante la prima consulenza valutiamo la situazione, rispondiamo alle Sue domande e Le mostriamo le possibili direzioni di trattamento.",
       },
     },
     footer: {

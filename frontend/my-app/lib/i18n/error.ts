@@ -7,11 +7,11 @@ export const errorResources = {
       },
       500: {
         title: "Szerverhiba",
-        description: "Valami hiba történt a szerveren. Kérjük, próbáld újra később.",
+        description: "Valami hiba történt a szerveren. Kérjük, próbálja újra később.",
       },
       generic: {
         title: "Váratlan hiba",
-        description: "Valami nem várt dolog történt. Kérjük, próbáld újra.",
+        description: "Valami nem várt dolog történt. Kérjük, próbálja újra.",
       },
       backHome: "Vissza a főoldalra",
       errorCode: "Hibakód",
@@ -43,11 +43,11 @@ export const errorResources = {
       },
       500: {
         title: "Serverfehler",
-        description: "Auf unserer Seite ist etwas schiefgelaufen. Bitte versuche es später erneut.",
+        description: "Auf unserer Seite ist etwas schiefgelaufen. Bitte versuchen Sie es später erneut.",
       },
       generic: {
         title: "Unerwarteter Fehler",
-        description: "Etwas Unerwartetes ist passiert. Bitte versuche es erneut.",
+        description: "Etwas Unerwartetes ist passiert. Bitte versuchen Sie es erneut.",
       },
       backHome: "Zurück zur Startseite",
       errorCode: "Fehlercode",
@@ -61,11 +61,11 @@ export const errorResources = {
       },
       500: {
         title: "Errore del server",
-        description: "Qualcosa è andato storto sul nostro server. Riprova più tardi.",
+        description: "Qualcosa è andato storto sul nostro server. Riprovi più tardi.",
       },
       generic: {
         title: "Errore imprevisto",
-        description: "Qualcosa di imprevisto è successo. Per favore riprova.",
+        description: "Qualcosa di imprevisto è successo. La preghiamo di riprovare.",
       },
       backHome: "Torna alla home",
       errorCode: "Codice errore",

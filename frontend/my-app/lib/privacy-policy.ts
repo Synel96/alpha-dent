@@ -929,7 +929,7 @@ function it(): PrivacyPolicy {
           },
           {
             kind: "p",
-            text: "Il modulo di richiesta appuntamento (i pulsanti «Richiedi un appuntamento») non invia né conserva alcun dato: nome, numero di telefono, oggetto e messaggio inseriti sono usati solo dal Suo browser per preparare l'e-mail di richiesta nel Suo programma di posta. I dati ci raggiungono solo quando Lei invia tale e-mail dal Suo programma di posta; da quel momento li trattiamo secondo il punto 3.3. Dal computer può anche aprire l'e-mail in Gmail o Outlook.com sul web, oppure copiarne il testo; in tal caso viene inviata dal Suo account Google o Microsoft e si applica anche l'informativa del rispettivo fornitore. La preghiamo di non indicare nel messaggio dati sanitari dettagliati: ne parleremo durante l'appuntamento.",
+            text: "Il modulo di richiesta appuntamento (i pulsanti «Richieda un appuntamento») non invia né conserva alcun dato: nome, numero di telefono, oggetto e messaggio inseriti sono usati solo dal Suo browser per preparare l'e-mail di richiesta nel Suo programma di posta. I dati ci raggiungono solo quando Lei invia tale e-mail dal Suo programma di posta; da quel momento li trattiamo secondo il punto 3.3. Dal computer può anche aprire l'e-mail in Gmail o Outlook.com sul web, oppure copiarne il testo; in tal caso viene inviata dal Suo account Google o Microsoft e si applica anche l'informativa del rispettivo fornitore. La preghiamo di non indicare nel messaggio dati sanitari dettagliati: ne parleremo durante l'appuntamento.",
           },
           {
             kind: "p",

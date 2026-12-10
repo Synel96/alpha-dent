@@ -229,7 +229,7 @@ export const metaResources = {
         clinic: {
           title: "Clinica dentale a Sopron – studio e laboratorio | Alphadent",
           description:
-            "Scopri la nostra clinica dentale a Sopron: studio moderno e laboratorio odontotecnico CAD/CAM interno dal 1996, centro di riferimento CAMLOG Gold.",
+            "Scopra la nostra clinica dentale a Sopron: studio moderno e laboratorio odontotecnico CAD/CAM interno dal 1996, centro di riferimento CAMLOG Gold.",
         },
         services: {
           title: "Trattamenti dentali a Sopron, Ungheria | Alphadent",
